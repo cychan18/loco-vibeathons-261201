@@ -32,23 +32,23 @@
 
 *Update this when a screen has been generated and checked against the spec.*
 
-* [ ] `demo-office-wide.html` — D1 內勤寬屏
-* [ ] `demo-office-map.html` — D2 內勤窄屏地圖
-* [ ] `demo-office-board.html` — D3 內勤窄屏交接
-* [ ] `demo-file-candidate.html` — D4 荃灣候選檔案
-* [ ] `demo-file-preparing.html` — D5 籌備中，上線未過
-* [ ] `demo-field-new.html` — D6 外勤清單同新增睇位
-* [ ] `demo-field-spot.html` — D7 外勤泊位同品牌框
-* [ ] `demo-proposal.html` — D8 提案三頁，未簽署
-* [ ] `full-sign-in.html` — F1 登入
-* [ ] `full-sign.html` — F2 合作方簽署
-* [ ] `full-field-count.html` — F3 容量同點算
-* [ ] `full-file-pending.html` — F4 已簽署待確認
-* [ ] `full-fence.html` — F5 圍欄
-* [ ] `full-iot.html` — F6 物業 IoT
-* [ ] `full-board-sourcing.html` — F7 Sourcing 身份嘅交接板
-* [ ] `full-proposal-states.html` — F8 第三頁兩態
-* [ ] `full-file-live.html` — F9 沙田運作中檔案
+* [x] `demo-office-wide.html` — D1 內勤寬屏
+* [x] `demo-office-map.html` — D2 內勤窄屏地圖
+* [x] `demo-office-board.html` — D3 內勤窄屏交接
+* [x] `demo-file-candidate.html` — D4 荃灣候選檔案
+* [x] `demo-file-preparing.html` — D5 籌備中，上線未過
+* [x] `demo-field-new.html` — D6 外勤清單同新增睇位
+* [x] `demo-field-spot.html` — D7 外勤泊位同品牌框
+* [x] `demo-proposal.html` — D8 提案三頁，未簽署
+* [x] `full-sign-in.html` — F1 登入
+* [x] `full-sign.html` — F2 合作方簽署
+* [x] `full-field-count.html` — F3 容量同點算
+* [x] `full-file-pending.html` — F4 已簽署待確認
+* [x] `full-fence.html` — F5 圍欄
+* [x] `full-iot.html` — F6 物業 IoT
+* [x] `full-board-sourcing.html` — F7 Sourcing 身份嘅交接板
+* [x] `full-proposal-states.html` — F8 第三頁兩態
+* [x] `full-file-live.html` — F9 沙田運作中檔案
 
 ## 5. The Roadmap (Backlog)
 
@@ -56,8 +56,8 @@
 
 ### High Priority
 
-- [ ] D1–D8，提示喺 `.stitch/prompts/demo.md`
-- [ ] F1–F9，提示喺 `.stitch/prompts/full.md`
+- [x] D1–D8，提示喺 `.stitch/prompts/demo.md`
+- [x] F1–F9，提示喺 `.stitch/prompts/full.md`
 
 ### Medium Priority
 
